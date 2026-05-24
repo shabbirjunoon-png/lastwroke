@@ -1,0 +1,19 @@
+name: shabbir_erp_full_1
+description: A simple Flutter demo for the Shabbir ERP project.
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=2.19.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

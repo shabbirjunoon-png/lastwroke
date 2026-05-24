@@ -1,0 +1,13 @@
+# Generic
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+# Flutter
+.flutter-plugins
+.packages
+.pub-cache
+.buildlog
+.dart_tool/
+.flutter-plugins-dependencies
